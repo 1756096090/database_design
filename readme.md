@@ -1,0 +1,1 @@
+Faltan las columnas de los Logs
